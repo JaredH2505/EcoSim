@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Basic Health Potion",
+    "price": 50,
+    "inflationRate": 5,
+    "supply": 1000,
+    "demand": 1000,
+    "needLevel": 1000,
+    "movingAvgDuration": 50
+  },
+  {
+    "name": "Mana Gem",
+    "price": 50,
+    "inflationRate": 5,
+    "supply": 1000,
+    "demand": 1000,
+    "needLevel": 1000,
+    "movingAvgDuration": 50
+  },
+  {
+    "name": "Magic Staff",
+    "price": 50,
+    "inflationRate": 5,
+    "supply": 1000,
+    "demand": 1000,
+    "needLevel": 1000,
+    "movingAvgDuration": 50
+  },
+  {
+    "name": "Bread Loaf",
+    "price": 50,
+    "inflationRate": 5,
+    "supply": 1000,
+    "demand": 1000,
+    "needLevel": 1000,
+    "movingAvgDuration": 50
+  }
+]

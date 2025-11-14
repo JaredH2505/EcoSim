@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Test.uss?fileID=7433441132597879392&amp;guid=049926148359d554e9f00d62cc85e657&amp;type=3#Test" />
+    <ui:VisualElement class="parent" style="flex-grow: 1; width: 150px; height: 150px; max-height: 150px; min-height: 150px;">
+        <ui:VisualElement class="child" style="flex-grow: 1;" />
+        <ui:Label tabindex="-1" text="Label" parse-escape-sequences="true" display-tooltip-when-elided="true" class="child my_label" />
+    </ui:VisualElement>
+</ui:UXML>

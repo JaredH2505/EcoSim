@@ -1,0 +1,10 @@
+[
+  {
+    "commodity": "Bread Loaf",
+    "inflationShift": -2,
+    "supplyShift": 50,
+    "demandShift": -50,
+    "needShift": 0,
+    "movingAvgDurationShift": 0
+  }
+]

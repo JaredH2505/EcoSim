@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa6e9ee059b12be4b9d330b487c64d9b, type: 3}
+  m_Name: Bread
+  m_EditorClassIdentifier: 
+  ID: 7044a11d-647c-4a40-80c1-0188fb3e49b7
+  FriendlyName: Bread Loaf
+  Description: A lofe of hard bread
+  SellPrice: 5
+  Icon: {fileID: 21300000, guid: 4d92bd2ec6e553348bdb49ba077051d8, type: 3}
+  SlotDimension:
+    Height: 1
+    Width: 1

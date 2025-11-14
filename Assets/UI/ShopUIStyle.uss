@@ -1,0 +1,80 @@
+.Header_Text {
+    font-size: 50px;
+    color: rgb(255, 255, 255);
+}
+
+.Header {
+    flex-grow: 1;
+    align-items: center;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border-left-color: rgb(249, 110, 70);
+    border-right-color: rgb(249, 110, 70);
+    border-top-color: rgb(249, 110, 70);
+    border-bottom-color: rgb(249, 110, 70);
+    border-bottom-width: 10px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    height: 10%;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.Body {
+    margin-right: 5px;
+    margin-left: 10px;
+    padding-left: 10px;
+    border-left-color: rgb(249, 110, 70);
+    border-right-color: rgb(249, 110, 70);
+    border-top-color: rgb(249, 110, 70);
+    border-bottom-color: rgb(249, 110, 70);
+    border-right-width: 0;
+    border-left-width: 0;
+    height: 90%;
+}
+
+.unity-scroller__low-button {
+    background-color: rgb(0, 103, 165);
+}
+
+.unity-scroller__high-button {
+    background-color: rgb(0, 103, 165);
+}
+
+#unity-tracker {
+    background-color: rgb(0, 151, 165);
+}
+
+#unity-dragger {
+    background-color: rgb(0, 232, 252);
+}
+
+.visual-icon-container {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    padding: 15px;
+    background-color: rgb(14, 14, 14);
+    border-width: 1px;
+    border-color: rgb(75, 75, 75);
+}
+
+.visual-icon {
+    height: 100%;
+    width: 100%;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.slot-icon-highlighted {
+    border-width: 1px;
+    border-color: rgb(202, 158, 0);
+    transform-origin: center;
+    position: absolute;
+    visibility: hidden;
+}
+
+.visual-price {
+    font-size: 25px;
+    -unity-text-align: lower-left;
+    color: rgb(255, 255, 255);
+}

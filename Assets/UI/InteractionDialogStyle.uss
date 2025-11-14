@@ -1,0 +1,36 @@
+VisualElement {}
+
+
+:root
+{
+	align-items:center;
+	justify-content:flex-end;
+	padding-bottom:25px;
+}
+
+#Main {
+	background-image: url('project://database/Assets/Art/UI/PNG/grey_panel.png');
+	-unity-background-image-tint-color: red;
+	opacity:50;
+	width:75%;
+	height:25%;
+
+}
+
+.seperator
+{
+
+	height: 5px;
+	border-top-width: 2px;
+	border-color: black;
+}
+
+#Title
+{
+	padding: 5px;
+}
+
+#Body
+{
+	flex-grow:2;
+}
